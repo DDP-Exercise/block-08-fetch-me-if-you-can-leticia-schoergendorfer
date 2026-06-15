@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="88b2efc4-5114-4912-a143-ced8c847123d" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/index.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/class.post.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/class.post.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/class.user.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/class.user.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/main.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/main.js" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="CSS File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000010729393813" />
+      <entry key="MS500" value="1.0639904312767776" />
+      <entry key="S2" value="1.5029545707683072" />
+      <entry key="S5" value="1.7596464344257075" />
+      <entry key="S10" value="1.8715769813537455" />
+      <entry key="S30" value="1.9552167235098281" />
+      <entry key="S60" value="1.9773518933883683" />
+      <entry key="M2" value="1.9886110930939265" />
+      <entry key="M5" value="1.9954287771255557" />
+      <entry key="M10" value="1.997711770565806" />
+      <entry key="M15" value="1.9984739313409796" />
+      <entry key="M30" value="1.9992366743374563" />
+      <entry key="H1" value="1.9996182643076588" />
+      <entry key="H2" value="1.9998091139350844" />
+      <entry key="H4" value="1.9999045524124213" />
+      <entry key="D1" value="1.9999840914360443" />
+      <entry key="W1" value="1.9999977273325111" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.2155157967507428E-6" />
+      <entry key="MS500" value="0.06788847904404542" />
+      <entry key="S2" value="0.7246466268021712" />
+      <entry key="S5" value="1.3058164740389822" />
+      <entry key="S10" value="1.6104130910841659" />
+      <entry key="S30" value="1.8591997628113441" />
+      <entry key="S60" value="1.9281263948662608" />
+      <entry key="M2" value="1.9636863197059073" />
+      <entry key="M5" value="1.9853829646086492" />
+      <entry key="M10" value="1.9926761280283165" />
+      <entry key="M15" value="1.9951139996447846" />
+      <entry key="M30" value="1.9975552885536372" />
+      <entry key="H1" value="1.9987772161314787" />
+      <entry key="H2" value="1.9993885009883567" />
+      <entry key="H4" value="1.9996942237197" />
+      <entry key="D1" value="1.9999490335675036" />
+      <entry key="W1" value="1.9999927189899858" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3EwDrJlfd6Rs2Tl8hTvcwlWk4wY" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JavaScript Debug.index.html.executor": "Run",
+    "Node.js.main.js.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "javascript.preferred.runtime.type.id": "node",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "/Users/leticiaschorgendorfer/Documents/FH/JavaScript/block-08-fetch-me-if-you-can-leticia-schoergendorfer",
+    "list.type.of.created.stylesheet": "CSS",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-WS-261.24374.125" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="88b2efc4-5114-4912-a143-ced8c847123d" name="Changes" comment="" />
+      <created>1781080935334</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1781080935334</updated>
+      <workItem from="1781080936360" duration="1016000" />
+      <workItem from="1781541887498" duration="638000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
